@@ -1,5 +1,16 @@
 Welcome to the RecyclerViewUtils wiki!
 # refresh and load more recycler view
+
+## Gradle
+```
+repositories {
+    maven { url "https://oss.sonatype.org/content/repositories/snapshots" }
+}
+
+dependencies {
+    compile compile 'com.github.captain-miao:recyclerviewutils:1.1.7'
+}
+```
 ## layout
 ```
 <?xml version="1.0" encoding="utf-8"?>
