@@ -52,7 +52,7 @@ public class SimpleAdapter extends BaseWrapperRecyclerAdapter<String, SimpleAdap
 
 ```
 
-## linearLayout recycler view
+## LinearLayout recycler view
 ```
     private SimpleAdapter mAdapter;
     private WrapperRecyclerView mWrapperRecyclerView;
